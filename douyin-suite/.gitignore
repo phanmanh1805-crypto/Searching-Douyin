@@ -1,0 +1,21 @@
+# Bí mật
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Dữ liệu sinh ra khi chạy
+douyin_data.db
+douyin_data.db-journal
+douyin_data.db-wal
+douyin_data.db-shm
+downloads/
+output/
+temp/
+
+# Media test
+*.mp4
+*.mp3
